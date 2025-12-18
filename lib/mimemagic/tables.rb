@@ -1,7 +1,7 @@
 # -*- coding: binary -*-
 # frozen_string_literal: true
 # Generated from script/freedesktop.org.xml
-require 'nokogiri'
+require 'nokolexbor'
 require 'mimemagic/path'
 
 class MimeMagic
@@ -72,7 +72,7 @@ class MimeMagic
   def self.parse_database
     file = open_mime_database
 
-    doc = Nokogiri::XML(file)
+    doc = Nokolexbor::XML(file)
     extensions = {}
     types = {}
     magics = []
